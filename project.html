@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oscar Omondi | Projects</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            padding: 2rem;
+            background: #020617;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 2rem;
+        }
+
+        .card {
+            background: #1e293b;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #38bdf8;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #38bdf8;
+            color: #000;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Projects</h1>
+    <p>Explore some of my work and development journey</p>
+</header>
+
+<section class="projects">
+
+    <div class="card">
+        <h3>Student Management System</h3>
+        <p>A Python and MySQL based system designed to manage student records efficiently, reducing manual paperwork.</p>
+        <a href="#" class="btn">View Project</a>
+    </div>
+
+    <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>A modern responsive website showcasing my skills, projects, and personal brand using HTML and CSS.</p>
+        <a href="#" class="btn">View Project</a>
+    </div>
+
+    <div class="card">
+        <h3>Calculator Application</h3>
+        <p>A simple calculator built using Python that performs basic arithmetic operations with a clean interface.</p>
+        <a href="#" class="btn">View Project</a>
+    </div>
+
+</section>
+
+</body>
+</html>
